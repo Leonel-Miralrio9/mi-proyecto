@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Paws",
+    "especie": "Perro",
+    "edad": "Cachorro",
+    "edadTexto": "8 meses",
+    "salud": "Salud estable",
+    "descripcion": "Paws es un mestizo juguetón y lleno de energía. Le encanta correr detrás de pelotas y dormir en el sofá. Busca una familia activa que le dé mucho amor.",
+    "imagen": "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=400",
+      "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400",
+      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Luna",
+    "especie": "Gato",
+    "edad": "Adulto",
+    "edadTexto": "2 años",
+    "salud": "Salud estable",
+    "descripcion": "Luna es una gatita cariñosa y curiosa. Disfruta los rincones soleados, los juguetes suaves y la compañía tranquila. Está buscando una familia que le brinde mucho amor, paciencia y un hogar seguro.",
+    "imagen": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400",
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400",
+      "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=400"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Max",
+    "especie": "Perro",
+    "edad": "Senior",
+    "edadTexto": "7 años",
+    "salud": "Salud estable",
+    "descripcion": "Max es un perro tranquilo y agradecido. Busca un hogar donde pueda descansar y recibir mucho cariño. Es ideal para personas que buscan un compañero calmado.",
+    "imagen": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400",
+      "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400",
+      "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Milo",
+    "especie": "Gato",
+    "edad": "Cachorro",
+    "edadTexto": "1 año",
+    "salud": "Salud estable",
+    "descripcion": "Milo es un gatito juguetón y sociable. Le encanta explorar y dormir en cajas. Se lleva bien con niños y con otros gatos.",
+    "imagen": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400",
+      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400",
+      "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=400"
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Bruno",
+    "especie": "Perro",
+    "edad": "Adulto",
+    "edadTexto": "3 años",
+    "salud": "Salud estable",
+    "descripcion": "Bruno es un perro leal y protector. Disfruta los paseos largos y aprender trucos nuevos. Busca una familia responsable que lo incluya en sus actividades.",
+    "imagen": "https://images.unsplash.com/photo-1552053831-71594a27632d?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400",
+      "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400",
+      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400"
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Nala",
+    "especie": "Gato",
+    "edad": "Adulto",
+    "edadTexto": "4 años",
+    "salud": "Salud estable",
+    "descripcion": "Nala es una gata independiente pero cariñosa cuando ella decide. Le gustan los lugares altos y observar por la ventana. Ideal para departamentos.",
+    "imagen": "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=400",
+      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400",
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400"
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Rocky",
+    "especie": "Perro",
+    "edad": "Cachorro",
+    "edadTexto": "6 meses",
+    "salud": "Salud estable",
+    "descripcion": "Rocky es un cachorro curioso y lleno de energía. Necesita una familia con tiempo para jugar y enseñarle buenos hábitos. Se lleva bien con todos.",
+    "imagen": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400",
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=400",
+      "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400"
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Canela",
+    "especie": "Perro",
+    "edad": "Senior",
+    "edadTexto": "9 años",
+    "salud": "Salud estable",
+    "descripcion": "Canela es una perrita dulce y tranquila. Busca un hogar donde pueda pasar sus años dorados rodeada de cariño y descanso.",
+    "imagen": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600",
+    "miniaturas": [
+      "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400",
+      "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400",
+      "https://images.unsplash.com/photo-1552053831-71594a27632d?w=400"
+    ]
+  }
+]

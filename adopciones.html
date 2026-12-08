@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopta | Salvando Huellitas</title>
+  <link rel="stylesheet" href="Salvando_Huellitas.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="logo.jpeg" alt="Logo Perro">
+      Salvando Huellitas
+    </a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="adopciones.html">Adopta</a>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=salvandohuellitas80@gmail.com&su=Quiero%20ayudar%20a%20Salvando%20Huellitas&body=Hola%2C%20Salvando%20Huellitas%3A%0A%0AMe%20gustar%C3%ADa%20apoyar%20su%20labor%20y%20quisiera%20saber%20c%C3%B3mo%20puedo%20ayudar.%0A%0AMi%20nombre%20es%3A%20%0AMi%20tel%C3%A9fono%3A%20%0A%C2%BFC%C3%B3mo%20me%20gustar%C3%ADa%20ayudar%3F%20%28voluntariado%2C%20donaci%C3%B3n%2C%20difusi%C3%B3n%2C%20etc.%29%3A%20%0AMensaje%3A%20%0A%0AGracias." target="_blank" rel="noopener">Cómo ayudar</a>
+      <a href="index.html">Residentes</a>
+      <a href="index.html">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="catalogo-intro">
+    <h1>Encuentra a tu nuevo <span>mejor amigo.</span></h1>
+    <p>Todos merecen una segunda oportunidad.</p>
+  </section>
+
+  <main class="catalogo">
+    <aside class="filtros">
+      <h2>Buscar mascotas</h2>
+
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Buscar mascota">
+
+      <label for="especie">Especie</label>
+      <select id="especie">
+        <option>Todos</option>
+        <option>Perro</option>
+        <option>Gato</option>
+      </select>
+
+      <label for="edad">Edad</label>
+      <select id="edad">
+        <option>Todas</option>
+        <option>Cachorro</option>
+        <option>Adulto</option>
+        <option>Senior</option>
+      </select>
+
+      <div class="consejo">
+        <h3>Recuerda</h3>
+        <p>Adoptar es un compromiso lleno de amor y responsabilidad.</p>
+      </div>
+    </aside>
+
+    <section class="resultados">
+      <h2>Nuestros residentes</h2>
+      <!-- Aquí JavaScript inserta las tarjetas filtradas -->
+      <div class="cards" id="lista-adopciones"></div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+  <h3>Salvando Huellitas</h3>
+  <p>Más adopciones, más historias felices.</p>
+  <p>
+    Correo:
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=salvandohuellitas80@gmail.com&su=Contacto%20desde%20la%20pagina%20web&body=Hola%2C%20Salvando%20Huellitas%3A%0A%0AMe%20gustar%C3%ADa%20ponerme%20en%20contacto%20con%20ustedes.%0A%0AMi%20nombre%20es%3A%20%0AMi%20telefono%3A%20%0AMensaje%3A%20%0A%0AGracias.">
+      salvandohuellitas80@gmail.com
+    </a>
+  </p>
+  <p>© 2026 Salvando Huellitas</p>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

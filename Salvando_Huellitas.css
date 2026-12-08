@@ -1,0 +1,511 @@
+/* ==========================================================
+   SALVANDO HUELLITAS - HOJA DE ESTILOS COMPLETA
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+/* --- ESTILOS GENERALES --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f7f4eb;
+  color: #304b3e;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* --- ENCABEZADO Y LOGO --- */
+.header {
+  background: #fffdf7;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 2px solid #dfe4d9;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #304b3e;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #78977c;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #68766e;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #78977c;
+}
+
+/* --- BOTONES --- */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #304b3e;
+  color: white;
+  border-radius: 5px 15px 5px 15px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #78977c;
+  transform: translateY(-2px);
+}
+
+.btn-card {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #78977c;
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.btn-card:hover {
+  background: #304b3e;
+}
+
+.btn-donacion {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #8c624c;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 5px 15px 5px 15px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-donacion:hover {
+  background: #304b3e;
+  transform: translateY(-2px);
+}
+
+.etiqueta {
+  color: #78977c;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* --- PANTALLA 1: INICIO (HERO) --- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 8%;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 50px;
+  margin: 15px 0;
+  line-height: 1.1;
+}
+
+.hero-text h1 span {
+  color: #78977c;
+  font-style: italic;
+}
+
+.hero-text p {
+  color: #68766e;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50% 50% 10px 10px;
+  border: 5px solid #dce7d9;
+}
+
+/* --- SECCIÓN RESIDENTES --- */
+.residentes {
+  padding: 60px 8%;
+  text-align: center;
+  background: #fffdf7;
+}
+
+.residentes h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+}
+
+.residentes h2 span {
+  color: #78977c;
+}
+
+.subtitulo {
+  color: #68766e;
+  margin: 10px 0 30px;
+}
+
+/* --- TARJETAS DE MASCOTAS --- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.card {
+  background: #f7f4eb;
+  padding-bottom: 20px;
+  border-radius: 8px 25px 8px 8px;
+  border: 1px solid #dfe4d9;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(48, 75, 62, 0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin: 15px 0 5px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #68766e;
+  margin-bottom: 15px;
+}
+
+/* Mensaje cuando no hay resultados en los filtros */
+.cards > p {
+  grid-column: 1 / -1;
+  padding: 20px;
+  color: #68766e;
+  font-size: 14px;
+}
+
+/* --- PANTALLA 2: ADOPCIONES --- */
+.catalogo-intro {
+  background: #e6ecdf;
+  padding: 50px 8%;
+}
+
+.catalogo-intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+}
+
+.catalogo-intro h1 span {
+  color: #78977c;
+  font-style: italic;
+}
+
+.catalogo-intro p {
+  color: #68766e;
+  margin-top: 8px;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 30px;
+  padding: 40px 8%;
+  align-items: start;
+}
+
+.filtros {
+  background: #fffdf7;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #dfe4d9;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.filtros h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.filtros label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+.filtros input,
+.filtros select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dfe4d9;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 13px;
+  background: #f7f4eb;
+  color: #304b3e;
+}
+
+.filtros input:focus,
+.filtros select:focus {
+  outline: 2px solid #78977c;
+  border-color: #78977c;
+}
+
+.consejo {
+  margin-top: 20px;
+  background: #e7eee2;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.consejo h3 {
+  font-size: 14px;
+}
+
+.consejo p {
+  font-size: 11px;
+  color: #68766e;
+  margin-top: 5px;
+}
+
+.resultados h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* --- PANTALLA 3: DETALLE --- */
+.detalle {
+  padding: 40px 8%;
+}
+
+.ruta {
+  font-size: 12px;
+  color: #78977c;
+  margin-bottom: 20px;
+}
+
+.ruta a:hover {
+  text-decoration: underline;
+}
+
+.detalle-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.galeria {
+  width: 100%;
+}
+
+.foto-principal {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px 40px 8px 8px;
+  border: 4px solid #dce7d9;
+}
+
+.miniaturas {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.miniaturas img {
+  width: 33%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 2px solid #dfe4d9;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.miniaturas img:hover {
+  border-color: #78977c;
+  transform: scale(1.03);
+}
+
+.informacion h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  line-height: 1.1;
+}
+
+.informacion h3 {
+  color: #78977c;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.informacion p {
+  color: #68766e;
+  line-height: 1.6;
+}
+
+.adopcion-box {
+  background: #e2eadf;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px 25px 8px 8px;
+}
+
+.adopcion-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.adopcion-box p {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+  padding: 30px 8%;
+  background: #304b3e;
+  color: white;
+  text-align: center;
+  margin-top: 40px;
+}
+
+footer h3 {
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+footer p {
+  color: #dce7d9;
+  font-size: 12px;
+}
+
+/* --- ADAPTACIÓN A TABLETAS --- */
+@media (max-width: 800px) {
+  .hero,
+  .detalle-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .catalogo {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros {
+    position: static;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .informacion h1 {
+    font-size: 34px;
+  }
+
+  .foto-principal {
+    height: 300px;
+  }
+}
+
+/* --- ADAPTACIÓN A CELULARES --- */
+@media (max-width: 500px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .catalogo-intro h1 {
+    font-size: 28px;
+  }
+
+  .foto-principal {
+    height: 240px;
+  }
+
+  .miniaturas img {
+    height: 70px;
+  }
+}
+footer a {
+  color: #dce7d9;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
